@@ -1,6 +1,6 @@
 Welcome to k2-cfh wiki!
 
-**##### Table Of Contents**
+**#Table Of Contents**
 
 ***
 
