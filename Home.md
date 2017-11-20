@@ -1,9 +1,11 @@
-**# Table Of Contents**
+Welcome to k2-cfh wiki!
+
+**##### Table Of Contents**
 
 ***
 
 1. Branch Naming Convention
-1. Commit Message Convention
-1. Pull Request Naming and Description Convention
+2. Commit Message Convention
+3. Pull Request Naming and Description Convention
 
 
