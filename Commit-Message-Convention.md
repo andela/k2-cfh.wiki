@@ -4,7 +4,7 @@
 
 Any line cannot be longer than a 100 characters, meaning be concise.
 
-*Subject line* `<type>` should be:
+**Subject line** `<type>` should be:
 
 * feature
 * bug
@@ -29,12 +29,12 @@ Any line cannot be longer than a 100 characters, meaning be concise.
 * not capitalize first letter i.e no "Carry to safety"
 * not end with a dot (.)
 
-*Message body (optional)* If a body is to be written, it should:
+**Message body (optional)** If a body is to be written, it should:
 
 * written in present tense.
 * include reason for change and difference in the previous behaviour
 
-*Message Footer* This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes and Finishes. It should be written as:
+**Message Footer** This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes and Finishes. It should be written as:
 
 `Start #345`
 
