@@ -1,10 +1,10 @@
 #Format of the commit message
 
-<type>(<scope>): <subject>``<BLANK LINE> <body> <BLANK LINE> <footer>
+`<type>(<scope>): <subject>``<BLANK LINE> <body> <BLANK LINE> <footer>`
 
 Any line cannot be longer than a 100 characters, meaning be concise.
 
-*Subject line* <type> should be:
+*Subject line* `<type>` should be:
 
 * feature
 * bug
@@ -15,7 +15,7 @@ Any line cannot be longer than a 100 characters, meaning be concise.
 * style
 * test
 
-<scope> should be something specific to the commit change. For example:
+`<scope>` should be something specific to the commit change. For example:
 
 * costume
 * flight
@@ -23,7 +23,7 @@ Any line cannot be longer than a 100 characters, meaning be concise.
 * fan-base
 * logo and so on.
 
-<subject> text should:
+`<subject>` text should:
 
 * use present tense: "save" not "saved" or "saving"
 * not capitalize first letter i.e no "Carry to safety"
@@ -36,8 +36,8 @@ Any line cannot be longer than a 100 characters, meaning be concise.
 
 *Message Footer* This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes and Finishes. It should be written as:
 
-Start #345
+`Start #345`
 
 or in a case of multiple issues:
 
-Finishes #5438233, #5891837, #4988398
+`Finishes #5438233, #5891837, #4988398`
